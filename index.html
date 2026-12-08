@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+  <title>First-export onboarding wizard (India + Philippines) · Open MSME</title>
+  <meta name="description" content="The first registrations a business needs before its first export, in the right order: India (PAN, AD-bank account, GST, Udyam, IEC on DGFT, AD code) and the Philippines (DTI/SEC, LGU permits, BIR, bank, EMB exporter accreditation via CPRS) — with portal links and what to prepare. Free, in your browser.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="First-export onboarding wizard (India + Philippines) · Open MSME">
+  <meta property="og:description" content="An ordered, trackable walkthrough of the registrations a domestic MSME needs before its first export shipment.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/accent.css">
+  <link rel="stylesheet" href="assets/tool.css">
+  <script src="assets/theme-init.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">
+        <span class="dot"></span><b>Open MSME</b><span class="tag">first export</span>
+      </a>
+      <span class="sp"></span>
+      <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+      <button class="themer" data-themer type="button">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Export · India &amp; Philippines</div>
+        <h1>First-export onboarding wizard</h1>
+        <p class="lede">Becoming an exporter starts with a handful of registrations that have to happen in the right order. Tell the wizard what kind of business you are, and it lays out every step — the portal, what to prepare, what you get — and tracks what is done and what is blocked.</p>
+        <div class="who">
+          <span class="pill">Domestic MSMEs doing their first export</span>
+          <span class="pill reg">IN: IEC · GST · Udyam · AD code</span>
+          <span class="pill reg">PH: DTI/SEC · BIR · EMB CPRS</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="cols calc">
+        <section class="card">
+          <h2>Your business</h2>
+          <div class="field">
+            <span class="lbl" id="country-lbl">Exporting from</span>
+            <div class="seg" role="group" aria-labelledby="country-lbl">
+              <button type="button" data-country="IN" aria-pressed="true">India</button>
+              <button type="button" data-country="PH" aria-pressed="false">Philippines</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="entity">Type of business</label>
+            <select id="entity"></select>
+          </div>
+          <div class="field">
+            <span class="lbl" id="exports-lbl">You will export</span>
+            <div class="seg" role="group" aria-labelledby="exports-lbl">
+              <button type="button" data-exports="goods" aria-pressed="true">Goods</button>
+              <button type="button" data-exports="services" aria-pressed="false">Services</button>
+            </div>
+          </div>
+          <label class="chk"><input type="checkbox" id="regulated"> <span>My product is regulated (food, agri, fishery, spices, drugs, cosmetics, animal products …)</span></label>
+          <p class="small">Your answers and ticks are saved only in this browser (localStorage), separately for India and the Philippines.</p>
+        </section>
+
+        <section class="card sticky" aria-live="polite">
+          <h2>Where you are</h2>
+          <div class="result-primary">
+            <div class="k">Next step</div>
+            <div class="v next" id="next-title">—</div>
+            <div class="sub" id="next-sub">—</div>
+          </div>
+          <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
+          <table class="breakdown">
+            <tbody>
+              <tr><td>Steps in your plan</td><td class="num" id="c-total">—</td></tr>
+              <tr><td>Done</td><td class="num" id="c-done">—</td></tr>
+              <tr><td>Skipped (not needed)</td><td class="num" id="c-skipped">—</td></tr>
+              <tr><td>Ready to start now</td><td class="num" id="c-ready">—</td></tr>
+              <tr><td>Waiting on an earlier step</td><td class="num" id="c-blocked">—</td></tr>
+              <tr class="total"><td>Required steps still open</td><td class="num" id="c-req">—</td></tr>
+            </tbody>
+          </table>
+          <div id="warnings" class="warnings"></div>
+          <div class="btnrow">
+            <button class="btn primary" id="copy" type="button">Copy checklist</button>
+            <button class="btn ghost" id="print" type="button">Print / Save PDF</button>
+            <button class="btn ghost" id="reset" type="button">Clear ticks</button>
+          </div>
+          <p class="small" id="copy-msg" role="status"></p>
+        </section>
+      </div>
+
+      <section class="card">
+        <h2 id="plan-title">Your registration path</h2>
+        <p class="small legend"><span class="badge req">required</span> <span class="badge rec">recommended</span> <span class="badge opt">optional</span> — recommended and optional steps can be marked “not needed”.</p>
+        <ol class="plan" id="plan"></ol>
+      </section>
+
+      <section class="prose">
+        <h2>How it works</h2>
+        <p>Each registration is a step with prerequisites: an IEC needs the business's PAN and bank account; an AD code needs the IEC; in the Philippines the mayor's permit needs the barangay clearance, and BIR registration needs the mayor's permit. The wizard keeps only the steps that apply to your business type and to goods or services, drops prerequisites that do not apply to you, and sorts the rest so that every step comes after the steps it depends on (keeping the usual adviser order where there is a choice).</p>
+        <p>As you tick steps, every remaining step is shown as <strong>ready</strong> (everything it needs is done) or <strong>waiting</strong> on named earlier steps. If you tick a step before its prerequisites — say you already have a BIR certificate but no mayor's permit on file — it stays ticked, and the wizard flags it so you can check the registration was issued with the right details. You are <strong>ready to ship</strong> once every required step is done; recommended steps (Udyam, LUT, RCMC …) are still listed because they save money or unlock benefits.</p>
+
+        <details class="assumptions">
+          <summary>Assumptions &amp; what to check</summary>
+          <p>This is a checklist, not legal advice. Forms, portals and document lists change; confirm each step with the agency before you apply. Fees are not shown because they change — the portal shows the current fee.</p>
+          <p>India: GST registration is marked required for goods exporters (an export is treated as an inter-State supply) and recommended for service exporters; IEC is required for goods and recommended for services (needed when claiming Foreign Trade Policy benefits). The annual IEC update window and LUT validity are stated as DGFT/GST currently describe them — check current rules.</p>
+          <p>Philippines: the LGU order (barangay → mayor's permit → BIR) is the common sequence; some LGUs run a one-stop shop or a different order. Exporter accreditation through the Client Profile Registration System (CPRS) is shown for goods exporters — confirm the current route with DTI's Export Marketing Bureau and the Bureau of Customs.</p>
+          <p>Product-specific licences are flagged as one step; for the Philippine agency detail per commodity use the Open MSME PH export clearance navigator.</p>
+        </details>
+        <div class="note">Part of Open MSME — free, open-source tools for small businesses in India and the Philippines. Nothing you enter leaves your browser.</div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+      <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/ui.js"></script>
+  <script src="assets/wizard.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
