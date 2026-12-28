@@ -167,3 +167,11 @@ test("PH barangay clearance is applied for at the city or municipal hall (RA 110
   assert.match(s.why, /RA 11032/);
   assert.doesNotMatch(s.agency, /^Barangay where/);
 });
+
+test("PH mayor's permit renewal is not stated as January for every LGU (RA 11032 s.11(e))", () => {
+  // Review fix: s.11(e) lets the LGU renew in January or on the permit's anniversary date.
+  const s = W.STEPS.find((x) => x.id === "ph-mayor");
+  assert.match(s.output, /January, or on the permit's anniversary date/);
+  assert.doesNotMatch(s.output, /renewed every January/);
+  assert.match(W.STEPS.find((x) => x.id === "ph-barangay").why, /section 11\(f\)/);
+});

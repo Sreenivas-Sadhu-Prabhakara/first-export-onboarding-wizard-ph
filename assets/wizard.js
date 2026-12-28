@@ -161,8 +161,8 @@
       title: "Barangay clearance for the business address (applied for with the mayor's permit)",
       agency: "City or municipal hall (BPLO), for the barangay",
       portal: null,
-      // RA 11032 (Ease of Doing Business Act, 2018): barangay clearance is applied for at the city/municipal hall; RA 7160 s.152 keeps it a condition of the permit.
-      why: "The business permit is issued only with the barangay's clearance of the business location (RA 7160, section 152). Under the Ease of Doing Business Act (RA 11032) you apply for it at the city or municipal hall together with the mayor's permit, not by a separate trip to the barangay.",
+      // RA 11032 (Ease of Doing Business Act, 2018) s.11(f): barangay clearance is applied for at the city/municipal hall; RA 7160 s.152 keeps it a condition of the permit.
+      why: "The business permit is issued only with the barangay's clearance of the business location (RA 7160, section 152). Under the Ease of Doing Business Act (RA 11032, section 11(f)) you apply for it at the city or municipal hall together with the mayor's permit, not by a separate trip to the barangay.",
       prepare: ["DTI or SEC certificate", "Lease contract or proof of ownership of the premises", "Valid ID of the owner / authorised representative"],
       output: "Barangay business clearance" },
 
@@ -172,7 +172,8 @@
       portal: null,
       why: "The local business permit lets you operate at that address. Many LGUs run a one-stop shop, and requirements and order vary by LGU — check with your BPLO.",
       prepare: ["DTI or SEC certificate and barangay clearance", "Lease contract or title, location sketch", "Fire safety inspection and other clearances your LGU asks for"],
-      output: "Mayor's / business permit (renewed every January)" },
+      // RA 11032 s.11(e): valid one year; the LGU renews in the first month of the year or on the anniversary date.
+      output: "Mayor's / business permit, valid for one year (renewed in January, or on the permit's anniversary date where your LGU uses that — ask your BPLO)" },
 
     { id: "ph-bir", country: "PH", kind: "required", requires: ["ph-mayor"],
       title: "BIR registration — TIN, Certificate of Registration (Form 2303), books and invoices",

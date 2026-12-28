@@ -51,7 +51,7 @@ and the Philippines.
 | IN | RCMC | Export Promotion Council / commodity board |
 | PH | Business name registration (sole proprietor) | DTI, bnrs.dti.gov.ph |
 | PH | SEC registration (partnership, corporation, OPC under the Revised Corporation Code, RA 11232) | SEC |
-| PH | Barangay clearance, applied for at the city or municipal hall together with the Mayor's / business permit (RA 11032 Ease of Doing Business Act, 2018; still a condition of the permit under RA 7160 s.152). Source, checked 22 December 2026: <https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html> | City/municipal BPLO, for the barangay |
+| PH | Barangay clearance, applied for at the city or municipal hall together with the Mayor's / business permit (RA 11032 Ease of Doing Business Act, 2018, s.11(f); still a condition of the permit under RA 7160 s.152). The permit is valid one year and renewed in January or on its anniversary date, as the LGU chooses (RA 11032 s.11(e)). Source, read 29 December 2026: <https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html> | City/municipal BPLO, for the barangay |
 | PH | BIR registration (Form 1901 / 1903, ORUS) → Certificate of Registration (Form 2303), books, invoices (Ease of Paying Taxes Act, RA 11976) | BIR |
 | PH | Business / foreign-currency bank account | Your bank |
 | PH | Exporter accreditation via the Client Profile Registration System (CPRS) | DTI Export Marketing Bureau · Bureau of Customs |
