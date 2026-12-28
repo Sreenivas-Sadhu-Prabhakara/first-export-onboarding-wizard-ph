@@ -160,3 +160,10 @@ test("checklistText lists every step with its state box and portal", () => {
   assert.match(txt, /https:\/\/www\.dgft\.gov\.in\//);
   assert.equal(txt.split("\n").filter((l) => /^\[/.test(l)).length, plan.steps.length);
 });
+
+test("PH barangay clearance is applied for at the city or municipal hall (RA 11032)", () => {
+  const s = W.STEPS.find((x) => x.id === "ph-barangay");
+  assert.match(s.agency, /City or municipal hall \(BPLO\)/);
+  assert.match(s.why, /RA 11032/);
+  assert.doesNotMatch(s.agency, /^Barangay where/);
+});

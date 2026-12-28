@@ -158,10 +158,11 @@
       output: "SEC Certificate of Registration / Incorporation" },
 
     { id: "ph-barangay", country: "PH", kind: "required", requires: ["ph-dti", "ph-sec"],
-      title: "Barangay clearance for the business address",
-      agency: "Barangay where the business is located",
+      title: "Barangay clearance for the business address (applied for with the mayor's permit)",
+      agency: "City or municipal hall (BPLO), for the barangay",
       portal: null,
-      why: "The city or municipality issues the business permit only after the barangay clears the business location.",
+      // RA 11032 (Ease of Doing Business Act, 2018): barangay clearance is applied for at the city/municipal hall; RA 7160 s.152 keeps it a condition of the permit.
+      why: "The business permit is issued only with the barangay's clearance of the business location (RA 7160, section 152). Under the Ease of Doing Business Act (RA 11032) you apply for it at the city or municipal hall together with the mayor's permit, not by a separate trip to the barangay.",
       prepare: ["DTI or SEC certificate", "Lease contract or proof of ownership of the premises", "Valid ID of the owner / authorised representative"],
       output: "Barangay business clearance" },
 

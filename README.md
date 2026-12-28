@@ -51,7 +51,7 @@ and the Philippines.
 | IN | RCMC | Export Promotion Council / commodity board |
 | PH | Business name registration (sole proprietor) | DTI, bnrs.dti.gov.ph |
 | PH | SEC registration (partnership, corporation, OPC under the Revised Corporation Code, RA 11232) | SEC |
-| PH | Barangay clearance, Mayor's / business permit | Barangay; city/municipal BPLO |
+| PH | Barangay clearance, applied for at the city or municipal hall together with the Mayor's / business permit (RA 11032 Ease of Doing Business Act, 2018; still a condition of the permit under RA 7160 s.152). Source, checked 22 December 2026: <https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html> | City/municipal BPLO, for the barangay |
 | PH | BIR registration (Form 1901 / 1903, ORUS) → Certificate of Registration (Form 2303), books, invoices (Ease of Paying Taxes Act, RA 11976) | BIR |
 | PH | Business / foreign-currency bank account | Your bank |
 | PH | Exporter accreditation via the Client Profile Registration System (CPRS) | DTI Export Marketing Bureau · Bureau of Customs |
@@ -81,8 +81,8 @@ by the tests); `assets/app.js` only wires the page.
   **recommended** for service exporters (IEC is needed for services mainly to claim Foreign
   Trade Policy benefits); Udyam, the LUT and linking the IEC profile are **recommended**;
   RCMC and the PH broker/forwarder step are **optional**.
-- The Philippine LGU order (barangay → mayor's permit → BIR) is the common sequence; some
-  LGUs run a one-stop shop or a different order. The CPRS route is shown as the catalogue
+- The Philippine LGU order (barangay clearance and mayor's permit, both applied for at the city or
+  municipal hall → BIR) is the common sequence; some LGUs run a different order. The CPRS route is shown as the catalogue
   describes it — confirm it with DTI-EMB and the Bureau of Customs.
 - Not covered: cooperatives (CDA), PEZA/BOI-registered enterprises, SSS/PhilHealth/Pag-IBIG
   or EPF/ESI employer registrations, per-shipment documents (shipping bill, export
